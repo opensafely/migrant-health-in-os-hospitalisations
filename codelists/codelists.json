@@ -1,3 +1,58 @@
 {
-  "files": {}
+  "files": {
+    "bristol-ambulatory-care-sensitive-conditions-acscs-nhs-19-condition-definition-icd-10.csv": {
+      "id": "bristol/ambulatory-care-sensitive-conditions-acscs-nhs-19-condition-definition-icd-10/7e0e5a6c",
+      "url": "https://www.opencodelists.org/codelist/bristol/ambulatory-care-sensitive-conditions-acscs-nhs-19-condition-definition-icd-10/7e0e5a6c/",
+      "downloaded_at": "2026-12-11 10:16:34.282472+00:00Z",
+      "sha": "01bc1860c6b52d6d6c56240fdf5bdb5caf309d4b"
+    },
+    "opensafely-interpreter-required.csv": {
+      "id": "opensafely/interpreter-required/07428a2a",
+      "url": "https://www.opencodelists.org/codelist/opensafely/interpreter-required/07428a2a/",
+      "downloaded_at": "2026-12-11 09:59:44.147791+00:00Z",
+      "sha": "3c305128cafa52f125ff16dfcaf33078e294cc59"
+    },
+    "opensafely-immigration-status-excl-refugee-asylum.csv": {
+      "id": "opensafely/immigration-status-excl-refugee-asylum/6a18086d",
+      "url": "https://www.opencodelists.org/codelist/opensafely/immigration-status-excl-refugee-asylum/6a18086d/",
+      "downloaded_at": "2026-12-11 09:59:25.426714+00:00Z",
+      "sha": "74bb584b67e52636941b4a3578b0a1a5a58790b2"
+    },
+    "opensafely-english-not-main-language.csv": {
+      "id": "opensafely/english-not-main-language/048fca34",
+      "url": "https://www.opencodelists.org/codelist/opensafely/english-not-main-language/048fca34/",
+      "downloaded_at": "2026-12-11 09:58:56.176172+00:00Z",
+      "sha": "05951b8eebb5ba1b11619ca16979cbbcc1d44ea4"
+    },
+    "opensafely-date-of-uk-entry.csv": {
+      "id": "opensafely/date-of-uk-entry/64964d8a",
+      "url": "https://www.opencodelists.org/codelist/opensafely/date-of-uk-entry/64964d8a/",
+      "downloaded_at": "2026-12-11 09:58:21.298775+00:00Z",
+      "sha": "b0ff7e0849145ea32f7bf6233dd8eb04e0958cf3"
+    },
+    "opensafely-british-ethnicities.csv": {
+      "id": "opensafely/british-ethnicities/6a897fb0",
+      "url": "https://www.opencodelists.org/codelist/opensafely/british-ethnicities/6a897fb0/",
+      "downloaded_at": "2026-12-11 09:58:00.627383+00:00Z",
+      "sha": "b29fb0154f75840482e61f4a66d62af208b31529"
+    },
+    "opensafely-asylum-or-refugee-status.csv": {
+      "id": "opensafely/asylum-or-refugee-status/3c14308a",
+      "url": "https://www.opencodelists.org/codelist/opensafely/asylum-or-refugee-status/3c14308a/",
+      "downloaded_at": "2026-12-11 09:57:39.014638+00:00Z",
+      "sha": "5898d3aa4d0d4d0eb2fa12d76d5ad60b689c3bfb"
+    },
+    "opensafely-born-outside-the-uk.csv": {
+      "id": "opensafely/born-outside-the-uk/1d9f3d69",
+      "url": "https://www.opencodelists.org/codelist/opensafely/born-outside-the-uk/1d9f3d69/",
+      "downloaded_at": "2026-12-11 09:57:20.305365+00:00Z",
+      "sha": "a34a5ec3362ffff05ae0fcb5d680f4eb55470c4d"
+    },
+    "opensafely-migration-status.csv": {
+      "id": "opensafely/migration-status/6b8056fe",
+      "url": "https://www.opencodelists.org/codelist/opensafely/migration-status/6b8056fe/",
+      "downloaded_at": "2026-12-11 09:57:02.724575+00:00Z",
+      "sha": "62350975146a45bea80e188e89f4fed5b28879af"
+    }
+  }
 }
