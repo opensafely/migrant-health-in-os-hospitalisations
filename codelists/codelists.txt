@@ -7,3 +7,4 @@ opensafely/english-not-main-language/048fca34/
 opensafely/immigration-status-excl-refugee-asylum/6a18086d/
 opensafely/interpreter-required/07428a2a/
 bristol/ambulatory-care-sensitive-conditions-acscs-nhs-19-condition-definition-icd-10/7e0e5a6c/
+bristol/ambulatory-care-sensitive-conditions-acscs-19-condition-definition-snomed-ct/21e8cd7a/

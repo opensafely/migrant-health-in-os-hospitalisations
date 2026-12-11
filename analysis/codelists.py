@@ -61,3 +61,8 @@ acsc_icd10 = codelist_from_csv(
     "codelists/bristol-ambulatory-care-sensitive-conditions-acscs-nhs-19-condition-definition-icd-10.csv",
     column="code")
 
+acsc_snomed = codelist_from(
+    "codelists/bristol-ambulatory-care-sensitive-conditions-acscs-19-condition-definition-snomed-ct.csv",
+    column="code"
+)
+
