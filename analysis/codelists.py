@@ -66,3 +66,10 @@ acsc_snomed = codelist_from(
     column="code"
 )
 
+mental_health_codes = codelist_from_csv(
+    "codelists/opensafely-mental-and-behavioural-disorders-icd-10.csv",
+    column=code
+)
+
+
+

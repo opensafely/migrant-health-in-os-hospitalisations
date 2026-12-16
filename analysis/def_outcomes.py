@@ -54,7 +54,7 @@ unplanned_admissions = hospital_admissions.where(
 )
 
 # ============================================================
-# Outcome 3: Unplanned admissions due to ACSCs
+# Outcome 3: Unplanned admissions due to ambulatory care sensitive conditions (ACSCs)
 # ============================================================
 
 unplanned_acsc_admissions = unplanned_admissions.where(
@@ -66,9 +66,6 @@ unplanned_acsc_admissions = unplanned_admissions.where(
 # Outcome 4: Unplanned admissions due to UCSCs
 # ============================================================
 
-unplanned_ucsc_admissions = unplanned_admissions.where(
-    unplanned_admissions.primary_diagnosis.is_in(ucsc_codes)
-)
 
 # ============================================================
 # Outcome 5: Hospital admissions due to mental health causes
@@ -85,17 +82,9 @@ mental_health_admissions = hospital_admissions.where(
 # Outcome 6: A&E attendances
 # ============================================================
 
-# Defined above using the ec table.
-
 # ============================================================
 # Outcome 7: A&E attendances due to ACSCs
 # ============================================================
-
-acsc_ae_attendances. = ae_attendances.where(
-    ae_attendances.
-)
-
-
 
 
 # ============================================================
@@ -111,9 +100,6 @@ outcomes = {
 
     "unplanned_acsc_admissions":
         unplanned_acsc_admissions.count_for_patient(),
-
-    "unplanned_ucsc_admissions":
-        unplanned_ucsc_admissions.count_for_patient(),
 
     "mental_health_admissions":
         mental_health_admissions.count_for_patient(),

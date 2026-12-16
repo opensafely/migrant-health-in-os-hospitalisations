@@ -1,5 +1,11 @@
 {
   "files": {
+    "opensafely-mental-and-behavioural-disorders-icd-10.csv": {
+      "id": "opensafely/mental-and-behavioural-disorders-icd-10/62a1638d",
+      "url": "https://www.opencodelists.org/codelist/opensafely/mental-and-behavioural-disorders-icd-10/62a1638d/",
+      "downloaded_at": "2026-12-16 14:35:53.978292+00:00Z",
+      "sha": "ac2e0d591ba4d767adaff3f71ac957582c01872a"
+    },
     "bristol-ambulatory-care-sensitive-conditions-acscs-19-condition-definition-snomed-ct.csv": {
       "id": "bristol/ambulatory-care-sensitive-conditions-acscs-19-condition-definition-snomed-ct/21e8cd7a",
       "url": "https://www.opencodelists.org/codelist/bristol/ambulatory-care-sensitive-conditions-acscs-19-condition-definition-snomed-ct/21e8cd7a/",
